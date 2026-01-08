@@ -1,0 +1,7 @@
+{
+  "name": "江江的单词本",
+  "description": "A minimalist, high-performance AI dictionary providing concise translations, cultural context, and natural TTS audio with a organized study mode.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
